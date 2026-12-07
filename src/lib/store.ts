@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { Hotel, ChatMessage, Metrics } from "./types";
+import type { Hotel, ChatMessage, Metrics } from "./types";
 
 interface AppState {
   messages: ChatMessage[];
